@@ -1,12 +1,12 @@
 {
   "installer_delivery": "account",
-  "version": "0.1.43",
-  "notes": "Improved native Code Workspace, window restoration, and fullscreen behavior. Floating windows and the native editor now respect the macOS menu and notch safe area, including hide/show and minimize/restore. Includes the latest master fixes and native editor companion 0.5.14.\n",
-  "pub_date": "2026-10-21T09:23:35.000Z",
+  "version": "0.1.48",
+  "notes": "Use the screen edge to hide or show Main during license verification. Open projects already on this computer from setup. This update improves workspace restore, terminal rendering, floating window placement after display changes, and branch stacks. It also adds resizable attached panels, recent pull request filters, inline code browsing, faster notebooks, saved Console commands and on-device dictation.\n",
+  "pub_date": "2026-12-29T19:02:20.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRXBrdFFZcHVpbnNPYVdjMEdweDJUcGJMeEpJMFI3aGlLZEdrWHpMbXBQTmR2UG1QeG5tV01tK3hVbkdjNXYrWEx4WW5qUk9takhzY3JnbWJTWFZ4U1V0V2ZiN2l6MHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTczNzEyCWZpbGU6QmVudG9Cb2FyZC5hcHAudGFyLmd6CkxwdlhyOG1CeXJieUdjK3lYU2VFTjRqQldjbmtCQ3NLU3JnZ3RqZlQyUkN1TDR6bzJKd1lxemVUK1hiYytVNFYzKy9PbTduL3ZFdFpUNVRuMzNFUURBPT0K",
-      "url": "https://github.com/MohammedElmzoudi/bentoboard-releases/releases/download/v0.1.43/BentoBoard_0.1.43_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRXBrdFFZcHVpbnZVcjQ3VVhNSWVNcndoRUtEbWRxZHhON1E5RzNFVGpaOHBjWmhFd3pFRHNyUHVJT00vbXFiM3dCMUowalhjSUhPVUJEK1psMk02VWFmdXBKeWlraWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU4MjI3CWZpbGU6QmVudG9Cb2FyZC5hcHAudGFyLmd6CkovVGhUS0NCa2lxNytoY3dCMG9MZmxZaHdvdHA3QmdiMU0xcFo3VmlDZEJHWXdiRXhvTkdwWlNiSXlRNGp5TXZNK1BLVkorZTlmdDVRVjcvNURWNkNBPT0K",
+      "url": "https://github.com/MohammedElmzoudi/bentoboard-releases/releases/download/v0.1.48/BentoBoard_0.1.48_aarch64.app.tar.gz"
     }
   }
 }
